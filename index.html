@@ -1,0 +1,51 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">
+    Feedback Form
+</h2>
+
+<form action="/submit-feedback" method="POST">
+
+    <input
+        type="text"
+        name="name"
+        class="form-control mb-3"
+        placeholder="Enter Name"
+        required>
+
+    <input
+        type="email"
+        name="email"
+        class="form-control mb-3"
+        placeholder="Enter Email"
+        required>
+
+    <select
+        name="rating"
+        class="form-control mb-3"
+        required>
+
+        <option value="">Select Rating</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+
+    </select>
+
+    <textarea
+        name="comments"
+        class="form-control mb-3"
+        placeholder="Comments"
+        rows="5"></textarea>
+
+    <button class="btn btn-success">
+        Submit Feedback
+    </button>
+
+</form>
+
+{% endblock %}
